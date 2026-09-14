@@ -22,6 +22,24 @@ $on-laptop:        1000px;
         "variables",
         "footer-social",
         "projects",
+
+.site-title,
+.site-title a {
+  font-family: "Century Gothic", "CenturyGothic", "AppleGothic", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #b8590a, #d98324);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-decoration: none;
+}
+
+.site-title:hover,
+.site-title a:hover {
+  opacity: 0.85;
+}
         "profile",
         "footer",
         "style",
