@@ -19,6 +19,8 @@ published: true
 
 I am Hariprasad Vavilala, a biostatistician with experience in statistical analysis, epidemiological modelling, and biomedical research. I hold a PhD in Biostatistics and an MSc in Applied Statistics.
 
+Currently, I work as a Project Research Scientist – Biostatistics at the <a href="https://www.nin.res.in/">ICMR–National Institute of Nutrition (ICMR-NIN)</a>, Hyderabad.
+
 Previously, I was a Senior Research Fellow in the Bioinformatics Lab of the Department of Applied Biology at the <a href="https://www.iict.res.in/">CSIR–Indian Institute of Chemical Technology (CSIR-IICT)</a>, where I focused on Bayesian modelling, time-series analysis, and epidemiological research, contributing to several peer-reviewed publications.
 
 My core interests include statistical modelling, Bayesian methods, R programming, geospatial epidemiology, and the application of AI to infectious-disease surveillance and public-health research.
