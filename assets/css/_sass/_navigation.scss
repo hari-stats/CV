@@ -1,0 +1,11 @@
+// Navigation links — active tab highlight
+.links a {
+  transition: color 0.2s ease;
+}
+
+.links a.active {
+  color: #b8590a;
+  font-weight: 700;
+  border-bottom: 2px solid #b8590a;
+  padding-bottom: 2px;
+}
