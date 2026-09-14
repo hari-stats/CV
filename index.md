@@ -7,7 +7,7 @@ profile:
 published: true
 ---
 
-#### Research Agenda
+<span style="font-size: 1.4em; font-weight: bold; color: #2c5aa0;">Research Agenda</span>
 
 - Exploring AI and statistical methods to draw insights from complex health datasets, including nutritional data and NCD relationships.
 - Mapping disease hotspots using AI and geospatial modelling.  
