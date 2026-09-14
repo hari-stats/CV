@@ -12,8 +12,6 @@ published: true
 .publications-page .author-highlight {
   font-weight: 700;
   color: #b8590a;
-  background: linear-gradient(180deg, transparent 60%, #ffe3b8 60%);
-  padding: 0 2px;
 }
 </style>
 
