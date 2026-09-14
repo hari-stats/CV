@@ -21,3 +21,6 @@ Galvanizing & harmonizing old and new tools & technologies for containment of ve
 
 #### Professional Membership
 0. [IMS 2023](https://imstat.org/) - "<i>Institute of Mathematical Statistics</i>"
+0. Models of Infectious Disease Agent Study (MIDAS), 2023–26
+0. Epidemiology Foundation of India (EFI), Lifetime
+{: reversed="reversed"}
