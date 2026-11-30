@@ -19,7 +19,8 @@ published: true
 
 ## Journal Papers
 #### 2026
-1. <span class="author-highlight">Vavilala, H.</span>, Mopuri, R., Kadiri, M.R. et al. "Age and sex specific spatiotemporal dynamics of malaria in Assam from 2011 to 2023". Discov Public Health 23, 1763 (2026). (doi: [10.1186/s12982-026-02838-6](https://doi.org/10.1186/s12982-026-02838-6))
+0. <span class="author-highlight">Vavilala, H.</span>, Mopuri, R., Kadiri, M.R. et al. "Age and sex specific spatiotemporal dynamics of malaria in Assam from 2011 to 2023". Discov Public Health 23, 1763 (2026). (doi: [10.1186/s12982-026-02838-6](https://doi.org/10.1186/s12982-026-02838-6))
+   
 0. <span class="author-highlight">Vavilala, H.</span>, Mopuri, R., Kadiri, M. et al. 2026. "Quantifying the effect of climate and socio-demographic factors on malaria transmission in the Northeast region of India using geospatial modelling." GeoJournal 91, 102. (doi: [10.1007/s10708-026-11651-2](https://link.springer.com/epdf/10.1007/s10708-026-11651-2?sharing_token=3sgopYUiWp8ozsdO_3YfTPe4RwlQNchNByi7wbcMAY6NuDctIIfaGOcynhFCotAtlwIbh7d_PLq8iF1jXl5E1triLN03MmLKyQDwD1nmpzmkhJ3rjCg3aJxn55MNh0A3YMDL_Klv006JgrYgqTwV5aHIup6wwnQbHTkg_5rVRV0%3D))
 {: start="9" reversed="reversed"}
 
