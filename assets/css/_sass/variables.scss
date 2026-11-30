@@ -1,26 +1,31 @@
-$base-font-family: 'Work Sans', sans-serif;
-$base-font-size:   16px;
-$base-font-weight: 400;
-$small-font-size:  $base-font-size * 0.875;
-$base-line-height: 1.7;
+$base-font-family:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$heading-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$base-font-size:      16px;
+$base-font-weight:    400;
+$small-font-size:     $base-font-size * 0.875;
+$base-line-height:    1.7;
 
-$spacing-unit:     30px;
-$light-gray: gray;
-$text-color:       #333;
-$background-color: #fdfdfd;
-$brand-color:      #60c17d;
+$spacing-unit:        30px;
+$light-gray:          #E2E8F0;
+$muted-text:          #5A6275;
 
-// Color scheme for light
-$body-bg: #fdfdfd;
-$projectbox: #cfe6a4;
-$text-color: #333;
+// Novo Nordisk brand tokens
+$brand-color:         #001965; // Primary Novo navy
+$secondary-brand:     #004F93; // Secondary interactive blue
+$accent-color:        #00AAD9; // Turquoise highlight
+$background-color:    #FFFFFF;
 
-// Color scheme for dark modes
-$body-bg-dark: #061725;
-$projectbox-dark: lighten($body-bg-dark, 10%);
-$text-color-dark: #777;
+// Color scheme for light mode
+$body-bg:             #FFFFFF;
+$projectbox:          #F4F6F9;
+$text-color:          #1A1A2E;
 
-// Colour palette for project boxes
-$theme1: ("one",#388087),("two", #6FB3B8),("three",#BADFE7),("four",#C2EDCE),("five",#F6F6F2);
-$theme2: ("one",#E8DFE0),("two", #8D9B6A),("three",#8A9EA7),("four",#DAB692),("five",#8F5B34);
-$theme3: ("one",#78AAC3),("two", #C4DEED),("three",#97C8D6),("four",#EEAB74),("five",#F3CD86), ("six",#F5A280);
+// Color scheme for dark mode
+$body-bg-dark:        #061224;
+$projectbox-dark:     #0E2240;
+$text-color-dark:     #E2E8F0;
+
+// Colour palettes for project boxes (adapted to Novo Nordisk blues/teals)
+$theme1: ("one", #001965), ("two", #004F93), ("three", #0077B6), ("four", #00AAD9), ("five", #F4F6F9);
+$theme2: ("one", #E6EEF8), ("two", #C5DBF2), ("three", #8AB8E6), ("four", #4D94D4), ("five", #004F93);
+$theme3: ("one", #001965), ("two", #004F93), ("three", #00AAD9), ("four", #5ECAE8), ("five", #DCEBF7), ("six", #F4F6F9);

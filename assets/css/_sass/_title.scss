@@ -1,12 +1,19 @@
-// Site title styling — Century Gothic + amber gradient accent
+// Site title styling — Plus Jakarta Sans + Novo Nordisk blue-to-turquoise gradient
 .post-headline {
-  font-family: "Century Gothic", "CenturyGothic", "AppleGothic", sans-serif;
+  font-family: $heading-font-family;
   font-weight: 700;
-  letter-spacing: 0.5px;
-  background: -webkit-linear-gradient(90deg, #b8590a, #d98324);
-  background: -moz-linear-gradient(90deg, #b8590a, #d98324);
-  background: linear-gradient(90deg, #b8590a, #d98324);
+  letter-spacing: -0.02em;
+  background: -webkit-linear-gradient(90deg, $brand-color, $accent-color);
+  background: -moz-linear-gradient(90deg, $brand-color, $accent-color);
+  background: linear-gradient(90deg, $brand-color, $accent-color);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+
+  @media (prefers-color-scheme: dark) {
+    background: linear-gradient(90deg, #FFFFFF, $accent-color);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 }
