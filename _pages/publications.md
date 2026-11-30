@@ -22,7 +22,7 @@ published: true
 0. <span class="author-highlight">Vavilala, H.</span>, Mopuri, R., Kadiri, M.R. et al. "Age and sex specific spatiotemporal dynamics of malaria in Assam from 2011 to 2023". Discov Public Health 23, 1763 (2026). (doi: [10.1186/s12982-026-02838-6](https://doi.org/10.1186/s12982-026-02838-6))
    
 0. <span class="author-highlight">Vavilala, H.</span>, Mopuri, R., Kadiri, M. et al. 2026. "Quantifying the effect of climate and socio-demographic factors on malaria transmission in the Northeast region of India using geospatial modelling." GeoJournal 91, 102. (doi: [10.1007/s10708-026-11651-2](https://link.springer.com/epdf/10.1007/s10708-026-11651-2?sharing_token=3sgopYUiWp8ozsdO_3YfTPe4RwlQNchNByi7wbcMAY6NuDctIIfaGOcynhFCotAtlwIbh7d_PLq8iF1jXl5E1triLN03MmLKyQDwD1nmpzmkhJ3rjCg3aJxn55MNh0A3YMDL_Klv006JgrYgqTwV5aHIup6wwnQbHTkg_5rVRV0%3D))
-{: start="9" reversed="reversed"}
+{: start="10" reversed="reversed"}
 
 #### 2025
 0. Goswami, Abhinab, Srikanth Ponneganti, Vijayakumar Gangipangi, <span class="author-highlight">Hariprasad Vavilala</span>, Pullapanthula Radhakrishnanand, Sudhagar Selvaraju, Srinivasa Rao Mutheneni, Shreekant Bharti, and Tamilvanan Shunmugaperumal. 2025. “Intratympanic Injection of Emulsion-like Dispersions to Co-Deliver Cinnarizine and Morin Hydrate-Lipoid E80 Complex in a Rabbit Inner Ear Model.” Therapeutic Delivery 16 (8): 713–32.(doi: [10.1080/20415990.2025.2516411](https://www.tandfonline.com/doi/abs/10.1080/20415990.2025.2516411)) 
