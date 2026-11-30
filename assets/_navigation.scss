@@ -1,0 +1,18 @@
+// Navigation links — active tab highlight
+.links a {
+  color: $secondary-brand;
+  font-family: $heading-font-family;
+  font-weight: 500;
+  transition: color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    color: $brand-color;
+  }
+}
+
+.links a.active {
+  color: $brand-color;
+  font-weight: 700;
+  border-bottom: 2px solid $accent-color;
+  padding-bottom: 3px;
+}

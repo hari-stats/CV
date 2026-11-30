@@ -1,0 +1,43 @@
+.rounded-social-buttons {
+  text-align: center;
+}
+
+.rounded-social-buttons .social-button {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0.125rem solid $brand-color;
+  padding: 0;
+  text-decoration: none;
+  text-align: center;
+  color: #FFFFFF;
+  background: $brand-color;
+  font-size: 1.25rem;
+  font-weight: normal;
+  line-height: 2rem;
+  border-radius: 50%;
+  transition: all 0.25s ease;
+  margin-right: 0.35rem;
+  margin-bottom: 0.35rem;
+
+  &:hover,
+  &:focus {
+    color: $brand-color;
+    background: #FFFFFF;
+    border-color: $accent-color;
+    transform: translateY(-2px);
+  }
+}
+
+.rounded-social-buttons .fa-twitter,
+.fa-flickr,
+.fa-facebook-f,
+.fa-linkedin,
+.fa-github,
+.fa-orcid,
+.fa-researchgate,
+.fa-envelope {
+  font-size: 20px;
+}

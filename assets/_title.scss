@@ -1,0 +1,12 @@
+// Site title styling — Plus Jakarta Sans + Novo Nordisk blue-to-turquoise gradient
+.post-headline {
+  font-family: $heading-font-family;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: -webkit-linear-gradient(90deg, $brand-color, $accent-color);
+  background: -moz-linear-gradient(90deg, $brand-color, $accent-color);
+  background: linear-gradient(90deg, $brand-color, $accent-color);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
