@@ -1,31 +1,29 @@
 /* Profile */
 .profile {
-  border: 2px solid $light-gray;
-  margin-left: 1rem;
-  margin-right: 1rem;
-  margin-bottom: 1rem;
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 25, 101, 0.08);
-
-  @media (prefers-color-scheme: dark) {
-    border-color: #1D3557;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  }
+    border-style: solid;
+    border-color: $light-gray;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 20px;
+    
 }
 
 .left {
-  float: left;
+    float: left;
 }
 
 .right {
-  float: right;
+    float: right;
 }
 
 // adjust tile sizes on smaller screens
 @include media-query($on-phone) {
-  @media screen and (max-width: $on-phone) {
+  @media screen and (max-width: $on-phone){
+
     .profile {
       width: 40%;
     }
+
   }
 }
