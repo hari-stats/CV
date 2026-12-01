@@ -168,3 +168,25 @@ blockquote {
 .scroll::-webkit-scrollbar {
   display: none;
 }
+
+// Novo Nordisk navy section-heading banners
+article h2,
+article h4 {
+  display: block;
+  background-color: #001965;
+  color: #FFFFFF !important;
+  padding: 0.45em 0.7em;
+  border-radius: 4px;
+  margin: 1.1em 0 0.7em;
+}
+
+// About-page section labels are currently inline spans with this font-size style.
+article span[style*="font-size: 1.2em"] {
+  display: block;
+  width: fit-content;
+  background-color: #001965;
+  color: #FFFFFF !important;
+  padding: 0.45em 0.7em;
+  border-radius: 4px;
+  margin: 1.1em 0 0.7em;
+}
